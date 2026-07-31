@@ -1,0 +1,257 @@
+/* 問題CSS1: bodyタグの外側の余白を0にする */
+body {
+  margin:0px;
+  /* 問題CSS2: bodyタグの文字の種類を sans-serif にする */
+  font-family:sans-serif ;
+  /* 問題CSS3: bodyタグの文字色を #172033 にする */
+  color:#172033;
+  /* 問題CSS4: bodyタグの背景色を #eef3f8 にする */
+  background-color:#eef3f8 ;
+}
+
+/* 問題CSS5: pageクラスの横幅を min(92%, 860px) にする */
+.page {
+  width:min(92%,860px);
+  /* 問題CSS6: pageクラスの外側の余白を上下32px、左右autoにする */
+  margin:32px auto;
+}
+
+/* 問題CSS7: headerクラスを横並びにするため、displayをflexにする */
+.header {
+  display: flex;
+  /* 問題CSS8: headerクラスの中身を左右に分けるため、justify-contentをspace-betweenにする */
+  justify-content: space-between;
+  /* 問題CSS9: headerクラスのすき間を20pxにする */
+  gap:20px;
+  /* 問題CSS10: headerクラスの中身を下にそろえるため、align-itemsをendにする */
+  align-items: end;
+  /* 問題CSS11: headerクラスの下の余白を18pxにする */
+  margin-bottom: 18px;
+}
+
+/* 問題CSS12: h1タグの外側の余白を、上0、右0、下8px、左0にする */
+h1 {
+  margin:0px 0px 8px 0px;
+  /* 問題CSS13: h1タグの文字サイズを36pxにする */
+  font-size: 36px;
+}
+
+/* 問題CSS14: pタグの外側の余白を0にする */
+p {
+  margin: 0px;
+}
+
+/* 問題CSS15: hudクラスを横並びにするため、displayをflexにする */
+.hud {
+  display: flex;
+  /* 問題CSS16: hudクラスのすき間を10pxにする */
+  gap:10px;
+  /* 問題CSS17: hudクラスが狭い時に折り返せるよう、flex-wrapをwrapにする */
+  flex-wrap:wrap ;
+  /* 問題CSS18: hudクラスの中身を右に寄せるため、justify-contentをflex-endにする */
+  justify-content: flex-end;
+  /* 問題CSS19: hudクラスの文字を太くする */
+  font-weight: bold;
+}
+
+/* 問題CSS20: hudクラスの中にあるpタグの最小横幅を96pxにする */
+.hud p {
+  min-width: 96px;
+  /* 問題CSS21: hudクラスの中にあるpタグの内側の余白を上下10px、左右12pxにする */
+  padding:10px 12px;
+  /* 問題CSS22: hudクラスの中にあるpタグに、太さ2px、実線、色#d7e2f2の枠線をつける */
+  border:2px solid #d7e2f2 ;
+  /* 問題CSS23: hudクラスの中にあるpタグの角を8px丸くする */
+  border-radius: 8px;
+  /* 問題CSS24: hudクラスの中にあるpタグの背景色をwhiteにする */
+  background-color: white;
+  /* 問題CSS25: hudクラスの中にあるpタグの文字を中央にそろえる */
+  text-align: center;
+}
+
+/* 問題CSS26: game-panelクラスの内側の余白を18pxにする */
+.game-panel {
+  padding:18px;
+  /* 問題CSS27: game-panelクラスに、太さ2px、実線、色#c9d8eaの枠線をつける */
+  border:2px solid #c9d8ea;
+  /* 問題CSS28: game-panelクラスの角を8px丸くする */
+  border-radius: 8px;
+  /* 問題CSS29: game-panelクラスの背景色をwhiteにする */
+  background-color: white;
+}
+
+/* 問題CSS30: game-areaクラスのpositionをrelativeにする */
+.game-area {
+  position: relative;
+  /* 問題CSS31: game-areaクラスの高さを420pxにする */
+  height: 420px;
+  /* 問題CSS32: game-areaクラスからはみ出たものを隠す */
+  overflow: hidden;
+  /* 問題CSS33: game-areaクラスに、太さ3px、実線、色#203b5fの枠線をつける */
+  border: 3px solid #203b5f;
+  /* 問題CSS34: game-areaクラスの角を8px丸くする */
+  border-radius: 8px;
+  /* 問題CSS35: game-areaクラスの背景を linear-gradient(#f8fbff, #e9f1fb) にする */
+  background: linear-gradient(#f8fbff,#e9f1fb);
+}
+
+/* 問題CSS36: blocks-layerクラスのpositionをabsoluteにする */
+.blocks-layer {
+  position:absolute ;
+  /* 問題CSS37: blocks-layerクラスのinsetを0にする */
+  inset: 0;
+}
+
+/* 問題CSS38: blockクラスのpositionをabsoluteにする */
+.block {
+  position: absolute;
+  /* 問題CSS39: blockクラスの角を6px丸くする */
+  border-radius:  6px;
+  /* 問題CSS40: blockクラスに box-shadow: inset 0 -4px rgba(0, 0, 0, 0.16); をつける */
+  box-shadow:inset 0 -4px rgba(0,0,0,0.16) ;
+}
+
+/* 問題CSS41: block color-1クラスの背景色を #ef476f にする */
+.block.color-1 {
+  background-color: #ef476f;
+}
+
+/* 問題CSS42: block color-2クラスの背景色を #ffd166 にする */
+.block.color-2 {
+  background-color:#ffd166 ;
+}
+
+/* 問題CSS43: block color-3クラスの背景色を #06d6a0 にする */
+.block.color-3 {
+  background-color: #06d6a0;
+}
+
+/* 問題CSS44: ballクラスのpositionをabsoluteにする */
+.ball {
+  position: absolute;
+  /* 問題CSS45: ballクラスの横幅を18pxにする */
+  width: 18px;
+  /* 問題CSS46: ballクラスの高さを18pxにする */
+  height:18px;
+  /* 問題CSS47: ballクラスの角を50%丸くして円にする */
+  border-radius: 50%;
+  /* 問題CSS48: ballクラスの背景色を #265df2 にする */
+  background-color: #265df2;
+  /* ボールに影をつける処理です。この行は書かなくてよいです */
+  box-shadow: 0 4px 10px rgba(38, 93, 242, 0.28);
+
+}
+
+/* 問題CSS49: paddleクラスのpositionをabsoluteにする */
+.paddle {
+  position: absolute;
+  /* 問題CSS50: paddleクラスの横幅を112pxにする */
+  width: 112px;
+  /* 問題CSS51: paddleクラスの高さを16pxにする */
+  height: 16px;
+  /* 問題CSS52: paddleクラスの角を999px丸くする */
+  border-radius: 999px;
+  /* 問題CSS53: paddleクラスの背景色を #14213d にする */
+  background-color: #14213d;
+}
+
+/* 問題CSS54: message-boxクラスのpositionをabsoluteにする */
+.message-box {
+  position: absolute;
+  /* 問題CSS55: message-boxクラスのleftを50%にする */
+  left: 50%;
+  /* 問題CSS56: message-boxクラスのtopを58%にする */
+  top: 58%;
+  /* 問題CSS57: message-boxクラスのdisplayをgridにする */
+  display: grid;
+  /* 問題CSS58: message-boxクラスのすき間を6pxにする */
+  gap: 6px;
+  /* 問題CSS59: message-boxクラスの横幅を min(70%, 360px) にする */
+  width: min(70%,360px);
+  /* 問題CSS60: message-boxクラスの内側の余白を16pxにする */
+  padding: 16px;
+  /* 問題CSS61: message-boxクラスに、太さ2px、実線、色#b7c8ddの枠線をつける */
+  border: 2px solid #b7c8dd;
+  /* 問題CSS62: message-boxクラスの角を8px丸くする */
+  border-radius: 8px;
+  /* 問題CSS63: message-boxクラスの背景色を rgba(255, 255, 255, 0.94) にする */
+  background-color: rgba(255,255,255,0.94);
+  /* 問題CSS64: message-boxクラスの文字を中央にそろえる */
+  text-align: center;
+  /* 問題CSS65: message-boxクラスを中央に置くため、transformをtranslate(-50%, -50%)にする */
+  transform:translate(-50%,-50%) ;
+}
+
+/* 問題CSS66: message-box hideクラスのdisplayをnoneにする */
+.message-box.hide {
+  display: none;
+}
+
+/* 問題CSS67: message-boxクラスの中にあるstrongタグの文字サイズを24pxにする */
+.message-box strong {
+  font-size:24px;
+}
+
+/* 問題CSS68: controlsクラスのdisplayをgridにする */
+.controls {
+  display: grid;
+  /* 問題CSS69: controlsクラスのgrid-template-columnsを 1fr 1.3fr 1fr にする */
+  grid-template-columns: 1fr 1.3fr 1fr;
+  /* 問題CSS70: controlsクラスのすき間を10pxにする */
+  gap: 10px;
+  /* 問題CSS71: controlsクラスの上の余白を14pxにする */
+  margin-top: 14px;
+}
+
+/* 問題CSS72: buttonタグの最小高さを48pxにする */
+button {
+  min-height: 48px;
+  /* 問題CSS73: buttonタグの枠線をなくす */
+  border: 0;
+  /* 問題CSS74: buttonタグの角を8px丸くする */
+  border-radius: 8px;
+  /* 問題CSS75: buttonタグの文字色をwhiteにする */
+  color: white;
+  /* 問題CSS76: buttonタグの文字サイズを18pxにする */
+  font-size: 18px;
+  /* 問題CSS77: buttonタグの文字を太くする */
+  font-weight:bold;
+  /* 問題CSS78: buttonタグの背景色を #2662d9 にする */
+  background-color: #2662d9;
+  /* 問題CSS79: buttonタグのマウスカーソルをpointerにする */
+  cursor: pointer;
+}
+
+/* ボタンにマウスを重ねたときの処理です。この部分は書かなくてよいです */
+button:hover {
+  transform: translateY(-1px);
+}
+
+/* 問題CSS80: startButtonというidの背景色を #0f7b63 にする */
+#startButton {
+  background-color: #0f7b63;
+}
+
+/* 画面が狭いときに見やすくする処理です。この部分は書かなくてよいです */
+@media (max-width: 640px) {
+  .header {
+    display: grid;
+  }
+
+  .hud {
+    justify-content: stretch;
+  }
+
+  .hud p {
+    flex: 1;
+    min-width: 0;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .game-area {
+    height: 360px;
+  }
+}

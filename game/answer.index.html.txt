@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ブロック崩し</title>
+    <link rel="icon" href="data:," />
+
+    <!-- 問題HTML1: style.cssを読み込むlinkタグを書く。hrefは必ず "style.css" と書く -->
+  </head>
+  <body>
+    <!-- 問題HTML2: ページ全体をまとめるmainタグを作る。classは接続表の「ページ全体」を確認する -->
+    <link rel="stylesheet" href="style.css" />
+      <!-- 問題HTML3: タイトル部分をまとめるheaderタグを作る。classは接続表の「タイトル部分」を確認する -->
+    <main class="page">
+        <!-- タイトルと説明文をまとめるためのdivタグです。このタグは書かなくてよいです -->
+        <div>
+        <!-- 問題HTML4: h1タグで「ブロック崩し」と表示する -->
+      <header class="header">
+        <!-- 問題HTML5: pタグで「バーを動かして、ボールでブロックを全部消そう。」と表示する -->
+          <h1>ブロック崩し</h1>
+        </div>
+          <p>バーを動かして、ボールでブロックを全部消そう。</p>
+        <!-- 問題HTML6: ゲーム情報をまとめるdivタグを作る。classは接続表の「ゲーム情報」を確認し、aria-labelは「ゲーム情報」にする -->
+        <div class="hud" aria-label="ゲーム情報">
+          <!-- 問題HTML7: 「スコア: 」の文字を書き、数字の部分だけspanタグにする。idは接続表の「スコアの数字」を確認し、最初の数字は0にする -->
+          <p>スコア: <span id="scoreText">0</span></p>
+          <!-- 問題HTML8: 「のこり: 」の文字を書き、数字の部分だけspanタグにする。idは接続表の「のこりの数字」を確認し、最初の数字は3にする -->
+          <p>のこり: <span id="lifeText">3</span></p>
+          <!-- 問題HTML9: 「ブロック: 」の文字を書き、数字の部分だけspanタグにする。idは接続表の「ブロックの数字」を確認し、最初の数字は18にする -->
+          <p>ブロック: <span id="blockText">18</span></p>
+        <!-- ゲーム情報をまとめるdivタグを閉じる -->
+        </div>
+      <!-- タイトル部分をまとめるheaderタグを閉じる -->
+      </header>
+      <!-- 問題HTML10: ゲームパネルをまとめるsectionタグを作る。classは接続表の「ゲームパネル」を確認し、aria-labelは「ブロック崩し」にする -->
+      <section class="game-panel" aria-label="ブロック崩し">
+        <!-- 問題HTML11: ゲーム画面のdivタグを作る。idとclassは接続表の「ゲーム画面」を確認する -->
+        <div id="gameArea" class="game-area">
+          <!-- 問題HTML12: ブロックを置く場所のdivタグを作る。idとclassは接続表の「ブロックを置く場所」を確認する -->
+          <div id="blocksLayer" class="blocks-layer"></div>
+          <!-- 問題HTML13: ボールのdivタグを作る。idとclassは接続表の「ボール」を確認する -->
+          <div id="ball" class="ball"></div>
+          <!-- 問題HTML14: バーのdivタグを作る。idとclassは接続表の「バー」を確認する -->
+          <div id="paddle" class="paddle"></div>
+          <!-- 問題HTML15: メッセージ全体のdivタグを作る。idとclassは接続表の「メッセージ全体」を確認する -->
+          <div id="messageBox" class="message-box">
+            <!-- 問題HTML16: メッセージのタイトルをstrongタグで作る。idは接続表の「メッセージのタイトル」を確認し、「スタート」と表示する -->
+            <strong id="messageTitle">スタート</strong>
+            <!-- 問題HTML17: メッセージの説明をspanタグで作る。idは接続表の「メッセージの説明」を確認し、「スタートを押すとボールが動きます。」と表示する -->
+            <span id="messageText">スタートを押すとボールが動きます。</span>
+          <!-- メッセージ全体のdivタグを閉じる -->
+          </div>
+        <!-- ゲーム画面のdivタグを閉じる -->
+        </div>
+        <!-- 問題HTML18: 操作ボタンの場所をdivタグで作る。classは接続表の「操作ボタンの場所」を確認する -->
+        <div class="controls">
+          <!-- 問題HTML19: 左ボタンをbuttonタグで作る。idは接続表の「左ボタン」を確認し、typeはbutton、「左」と表示する -->
+          <button id="leftButton" type="button">左</button>
+          <!-- 問題HTML20: スタートボタンをbuttonタグで作る。idは接続表の「スタートボタン」を確認し、typeはbutton、「スタート」と表示する -->
+          <button id="startButton" type="button">スタート</button>
+          <!-- 問題HTML21: 右ボタンをbuttonタグで作る。idは接続表の「右ボタン」を確認し、typeはbutton、「右」と表示する -->
+          <button id="rightButton" type="button">右</button>
+        <!-- 操作ボタンの場所をまとめるdivタグを閉じる -->
+        </div>
+      <!-- ゲームパネルをまとめるsectionタグを閉じる -->
+      </section>
+    <!-- ページ全体をまとめるmainタグを閉じる -->
+    </main>
+    <!-- 問題HTML22: script.jsを読み込むscriptタグを書く。srcは必ず "script.js" と書く -->
+    <script src="script.js"></script>
+  </body>
+</html>

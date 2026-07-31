@@ -1,0 +1,69 @@
+ブロック崩し HTML ヒント2
+
+ほぼ答えです。詰まったら、この通りに書いてください。
+
+問題HTML1
+<link rel="stylesheet" href="style.css" />
+
+問題HTML2
+<main class="page">
+
+問題HTML3
+<header class="header">
+
+問題HTML4
+<h1>ブロック崩し</h1>
+
+問題HTML5
+<p>バーを動かして、ボールでブロックを全部消そう。</p>
+
+問題HTML6
+<div class="hud" aria-label="ゲーム情報">
+
+問題HTML7
+<p>スコア: <span id="scoreText">0</span></p>
+
+問題HTML8
+<p>のこり: <span id="lifeText">3</span></p>
+
+問題HTML9
+<p>ブロック: <span id="blockText">18</span></p>
+
+問題HTML10
+<section class="game-panel" aria-label="ブロック崩し">
+
+問題HTML11
+<div id="gameArea" class="game-area">
+
+問題HTML12
+<div id="blocksLayer" class="blocks-layer"></div>
+
+問題HTML13
+<div id="ball" class="ball"></div>
+
+問題HTML14
+<div id="paddle" class="paddle"></div>
+
+問題HTML15
+<div id="messageBox" class="message-box">
+
+問題HTML16
+<strong id="messageTitle">スタート</strong>
+
+問題HTML17
+<span id="messageText">スタートを押すとボールが動きます。</span>
+
+問題HTML18
+<div class="controls">
+
+問題HTML19
+<button id="leftButton" type="button">左</button>
+
+問題HTML20
+<button id="startButton" type="button">スタート</button>
+
+問題HTML21
+<button id="rightButton" type="button">右</button>
+
+問題HTML22
+<script src="script.js"></script>

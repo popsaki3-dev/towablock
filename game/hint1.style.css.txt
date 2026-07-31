@@ -1,0 +1,48 @@
+ブロック崩し CSS ヒント1
+
+考え方のヒントです。
+
+問題CSS1〜4
+body はページ全体です。
+margin、font-family、color、background を使います。
+
+問題CSS5〜6
+.page はページ全体の幅と位置です。
+width と margin を使います。
+
+問題CSS7〜11
+.header はタイトル側とスコア側を横に並べる場所です。
+display、justify-content、gap、align-items、margin-bottom を使います。
+
+問題CSS12〜14
+h1 と p の余白や文字サイズを整えます。
+margin と font-size を使います。
+
+問題CSS15〜25
+.hud と .hud p は、スコア、のこり、ブロック数の見た目です。
+display、gap、flex-wrap、justify-content、font-weight、min-width、padding、border、border-radius、background、text-align を使います。
+
+問題CSS26〜35
+.game-panel と .game-area はゲーム画面の外側です。
+padding、border、border-radius、background、position、height、overflow を使います。
+
+問題CSS36〜43
+.blocks-layer と .block はブロックを置く場所と、ブロックの見た目です。
+position、inset、border-radius、box-shadow、background を使います。
+
+問題CSS44〜48
+.ball はボールの見た目です。
+position、width、height、border-radius、background を使います。
+
+問題CSS49〜53
+.paddle はバーの見た目です。
+position、width、height、border-radius、background を使います。
+
+問題CSS54〜67
+.message-box は中央に出るメッセージです。
+position、left、top、display、gap、width、padding、border、border-radius、background、text-align、transform を使います。
+.message-box.hide は非表示にします。
+
+問題CSS68〜80
+.controls と button は下のボタンです。
+display、grid-template-columns、gap、margin-top、min-height、border、border-radius、color、font-size、font-weight、background、cursor を使います。

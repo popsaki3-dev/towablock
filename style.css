@@ -1,0 +1,103 @@
+/* このファイルは生徒はいじりません。 */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #172033;
+  background: #eef3f8;
+  font-family: sans-serif;
+}
+
+.home {
+  width: min(92%, 980px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 0;
+  display: grid;
+  align-content: center;
+  gap: 28px;
+}
+
+.hero {
+  display: grid;
+  gap: 10px;
+}
+
+.label {
+  margin: 0;
+  color: #2662d9;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.lead {
+  margin: 0;
+  max-width: 620px;
+  color: #44546c;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.action-card {
+  min-height: 220px;
+  padding: 24px;
+  display: grid;
+  align-content: end;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.58);
+  box-shadow: 0 18px 34px rgba(26, 45, 76, 0.14);
+}
+
+.action-card strong {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.action-card span {
+  line-height: 1.6;
+}
+
+.game-card {
+  background: #265df2;
+}
+
+.table-card {
+  background: #0f7b63;
+}
+
+.action-card:focus,
+.action-card:hover {
+  outline: 3px solid #172033;
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .home {
+    padding: 28px 0;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}

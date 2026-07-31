@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #172033;
+  background: #eef3f8;
+  font-family: sans-serif;
+}
+
+.page {
+  width: min(94%, 1120px);
+  margin: 0 auto;
+  padding: 28px 0 40px;
+}
+
+.header {
+  margin-bottom: 18px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.label {
+  margin: 0 0 6px;
+  color: #0f7b63;
+  font-weight: 700;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+.back-link {
+  padding: 10px 14px;
+  color: white;
+  background: #265df2;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.panel,
+.preview {
+  padding: 16px;
+  background: white;
+  border: 2px solid #c9d8ea;
+  border-radius: 8px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #d7e2f2;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: #e9f1fb;
+  font-size: 14px;
+}
+
+td:first-child {
+  width: 190px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 10px;
+  border: 2px solid #c9d8ea;
+  border-radius: 6px;
+  color: #172033;
+  font: inherit;
+}
+
+input:focus {
+  outline: 3px solid rgba(38, 98, 217, 0.25);
+  border-color: #265df2;
+}
+
+.fixed-cell {
+  display: inline-grid;
+  min-height: 38px;
+  align-items: center;
+  color: #52647d;
+}
+
+.tools {
+  margin: 0 0 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.status-message {
+  min-height: 24px;
+  margin: 0 0 12px;
+  color: #44546c;
+  font-weight: 700;
+}
+
+button {
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #0f7b63;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:nth-child(2),
+button:nth-child(4) {
+  background: #265df2;
+}
+
+button:focus,
+button:hover,
+.back-link:focus,
+.back-link:hover {
+  outline: 3px solid #172033;
+  outline-offset: 2px;
+}
+
+#fileInput {
+  display: none;
+}
+
+.preview {
+  margin-top: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 220px;
+  padding: 12px;
+  resize: vertical;
+  border: 2px solid #c9d8ea;
+  border-radius: 8px;
+  color: #172033;
+  background: #f8fbff;
+  font: 14px/1.6 monospace;
+}
+
+@media (max-width: 780px) {
+  .header {
+    display: grid;
+    align-items: start;
+  }
+
+  .tools {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,243 @@
+ブロック崩し CSS ヒント2
+
+ほぼ答えです。分からない問題と同じ問題番号を見てください。
+
+問題CSS1
+margin: 0;
+
+問題CSS2
+font-family: sans-serif;
+
+問題CSS3
+color: #172033;
+
+問題CSS4
+background: #eef3f8;
+
+問題CSS5
+width: min(92%, 860px);
+
+問題CSS6
+margin: 32px auto;
+
+問題CSS7
+display: flex;
+
+問題CSS8
+justify-content: space-between;
+
+問題CSS9
+gap: 20px;
+
+問題CSS10
+align-items: end;
+
+問題CSS11
+margin-bottom: 18px;
+
+問題CSS12
+margin: 0 0 8px;
+
+問題CSS13
+font-size: 36px;
+
+問題CSS14
+margin: 0;
+
+問題CSS15
+display: flex;
+
+問題CSS16
+gap: 10px;
+
+問題CSS17
+flex-wrap: wrap;
+
+問題CSS18
+justify-content: flex-end;
+
+問題CSS19
+font-weight: bold;
+
+問題CSS20
+min-width: 96px;
+
+問題CSS21
+padding: 10px 12px;
+
+問題CSS22
+border: 2px solid #d7e2f2;
+
+問題CSS23
+border-radius: 8px;
+
+問題CSS24
+background: white;
+
+問題CSS25
+text-align: center;
+
+問題CSS26
+padding: 18px;
+
+問題CSS27
+border: 2px solid #c9d8ea;
+
+問題CSS28
+border-radius: 8px;
+
+問題CSS29
+background: white;
+
+問題CSS30
+position: relative;
+
+問題CSS31
+height: 420px;
+
+問題CSS32
+overflow: hidden;
+
+問題CSS33
+border: 3px solid #203b5f;
+
+問題CSS34
+border-radius: 8px;
+
+問題CSS35
+background: linear-gradient(#f8fbff, #e9f1fb);
+
+問題CSS36
+position: absolute;
+
+問題CSS37
+inset: 0;
+
+問題CSS38
+position: absolute;
+
+問題CSS39
+border-radius: 6px;
+
+問題CSS40
+box-shadow: inset 0 -4px rgba(0, 0, 0, 0.16);
+
+問題CSS41
+background: #ef476f;
+
+問題CSS42
+background: #ffd166;
+
+問題CSS43
+background: #06d6a0;
+
+問題CSS44
+position: absolute;
+
+問題CSS45
+width: 18px;
+
+問題CSS46
+height: 18px;
+
+問題CSS47
+border-radius: 50%;
+
+問題CSS48
+background: #265df2;
+
+問題CSS49
+position: absolute;
+
+問題CSS50
+width: 112px;
+
+問題CSS51
+height: 16px;
+
+問題CSS52
+border-radius: 999px;
+
+問題CSS53
+background: #14213d;
+
+問題CSS54
+position: absolute;
+
+問題CSS55
+left: 50%;
+
+問題CSS56
+top: 58%;
+
+問題CSS57
+display: grid;
+
+問題CSS58
+gap: 6px;
+
+問題CSS59
+width: min(70%, 360px);
+
+問題CSS60
+padding: 16px;
+
+問題CSS61
+border: 2px solid #b7c8dd;
+
+問題CSS62
+border-radius: 8px;
+
+問題CSS63
+background: rgba(255, 255, 255, 0.94);
+
+問題CSS64
+text-align: center;
+
+問題CSS65
+transform: translate(-50%, -50%);
+
+問題CSS66
+display: none;
+
+問題CSS67
+font-size: 24px;
+
+問題CSS68
+display: grid;
+
+問題CSS69
+grid-template-columns: 1fr 1.3fr 1fr;
+
+問題CSS70
+gap: 10px;
+
+問題CSS71
+margin-top: 14px;
+
+問題CSS72
+min-height: 48px;
+
+問題CSS73
+border: 0;
+
+問題CSS74
+border-radius: 8px;
+
+問題CSS75
+color: white;
+
+問題CSS76
+font-size: 18px;
+
+問題CSS77
+font-weight: bold;
+
+問題CSS78
+background: #2662d9;
+
+問題CSS79
+cursor: pointer;
+
+問題CSS80
+background: #0f7b63;

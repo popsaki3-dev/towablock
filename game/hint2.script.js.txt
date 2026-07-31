@@ -1,0 +1,220 @@
+ブロック崩し ヒント2
+
+ほぼ答えです。詰まったら、この通りに書いてください。
+
+問題1
+x の 0 を次に書きかえます。
+
+320
+
+問題2
+y の 0 を次に書きかえます。
+
+318
+
+問題3
+dx の 0 を次に書きかえます。
+
+3
+
+問題4
+dy の 0 を次に書きかえます。
+
+-3
+
+問題5
+width の 0 を次に書きかえます。
+
+112
+
+問題6
+speed の 0 を次に書きかえます。
+
+8
+
+問題7
+blocks の中を次の二次元配列にします。
+
+[1, 1, 1, 1, 1, 1],
+[1, 1, 1, 1, 1, 1],
+[1, 1, 1, 1, 1, 1],
+
+問題8
+false の部分を次の条件に書きかえます。
+
+blocks[row][col] === 1
+
+問題9
+次のコードを書きます。
+
+count = count + 1;
+
+問題10
+0 の部分を次に書きかえます。
+
+1
+
+問題11
+右側の paddle.x を次に書きかえます。
+
+paddle.x - paddle.speed
+
+問題12
+右側の paddle.x を次に書きかえます。
+
+paddle.x + paddle.speed
+
+問題13
+false の部分を次の条件に書きかえます。
+
+paddle.x < 0
+
+問題14
+false の部分を次の条件に書きかえます。
+
+paddle.x + paddle.width > game.width
+
+問題15
+false の部分を次の条件に書きかえます。
+
+ball.x < 0
+
+問題16
+右側の ball.dx を次に書きかえます。
+
+ball.dx * -1
+
+問題17
+false の部分を次の条件に書きかえます。
+
+ball.x + ball.size > game.width
+
+問題18
+右側の ball.dx を次に書きかえます。
+
+ball.dx * -1
+
+問題19
+false の部分を次の条件に書きかえます。
+
+ball.y < 0
+
+問題20
+右側の ball.dy を次に書きかえます。
+
+ball.dy * -1
+
+問題21
+false の部分を次の条件に書きかえます。
+
+blocks[row][col] === 1 && isHitBallAndBlock(row, col)
+
+問題22
+1 の部分を次に書きかえます。
+
+0
+
+問題23
+右側の game.score を次に書きかえます。
+
+game.score + 1
+
+問題24
+右側の ball.dy を次に書きかえます。
+
+ball.dy * -1
+
+問題25
+false の部分を次の条件に書きかえます。
+
+countBlocks() === 0
+
+問題26
+false の部分を次の条件に書きかえます。
+
+ball.y > game.height
+
+問題27
+右側の game.life を次に書きかえます。
+
+game.life - 1
+
+問題28
+false の部分を次の条件に書きかえます。
+
+game.life <= 0
+
+問題29
+右側の ball.x を次に書きかえます。
+
+ball.x + ball.dx
+
+問題30
+右側の ball.y を次に書きかえます。
+
+ball.y + ball.dy
+
+問題31
+"" の中に次のidを書きます。
+
+gameArea
+
+問題32
+"" の中に次のidを書きます。
+
+blocksLayer
+
+問題33
+"" の中に次のidを書きます。
+
+ball
+
+問題34
+"" の中に次のidを書きます。
+
+paddle
+
+問題35
+"" の中に次のidを書きます。
+
+scoreText
+
+問題36
+"" の中に次のidを書きます。
+
+lifeText
+
+問題37
+"" の中に次のidを書きます。
+
+blockText
+
+問題38
+"" の中に次のidを書きます。
+
+messageBox
+
+問題39
+"" の中に次のidを書きます。
+
+messageTitle
+
+問題40
+"" の中に次のidを書きます。
+
+messageText
+
+問題41
+"" の中に次のidを書きます。
+
+startButton
+
+問題42
+"" の中に次のidを書きます。
+
+leftButton
+
+問題43
+"" の中に次のidを書きます。
+
+rightButton

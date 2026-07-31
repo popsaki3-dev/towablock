@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>接続表</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <p class="label">ブロック崩し</p>
+          <h1>接続表</h1>
+        </div>
+        <a class="back-link" href="../index.html">入口に戻る</a>
+      </header>
+
+      <section class="tools" aria-label="保存と読み込み">
+        <button id="downloadDataButton" type="button">保存データをダウンロード</button>
+        <button id="loadDataButton" type="button">保存データを読み込む</button>
+        <button id="copyMarkdownButton" type="button">Markdownをコピー</button>
+        <button id="downloadMarkdownButton" type="button">Markdownをダウンロード</button>
+        <input id="fileInput" type="file" accept="application/json,.json" />
+      </section>
+
+      <p id="statusMessage" class="status-message" aria-live="polite">
+        入力した内容は、このブラウザに自動保存されます。
+      </p>
+
+      <section class="panel" aria-label="接続表">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>画面のもの</th>
+                <th>HTMLのid</th>
+                <th>HTMLのclass</th>
+                <th>CSSで使う名前</th>
+                <th>JavaScriptの変数</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="preview" aria-label="Markdown確認">
+        <h2>Markdown確認</h2>
+        <textarea id="markdownPreview" readonly></textarea>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
